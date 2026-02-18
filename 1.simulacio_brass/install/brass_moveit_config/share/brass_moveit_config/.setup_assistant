@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: brass_erc
+    relative_path: urdf/brass_erc.urdf
+  srdf:
+    relative_path: config/brass_erc.srdf
+  package_settings:
+    author_name: ""
+    author_email: ""
+    generated_timestamp: 1745104822
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

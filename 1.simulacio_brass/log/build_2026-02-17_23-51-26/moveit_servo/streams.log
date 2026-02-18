@@ -1,0 +1,74 @@
+[0.284s] Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo -- -j14 -l14
+[0.822s] [  6%] Built target gtest_main
+[0.839s] [ 12%] Built target gtest
+[0.952s] [ 18%] Built target fake_command_publisher
+[1.147s] [ 24%] Built target servo_controller_input
+[1.277s] [ 33%] Built target moveit_servo_lib_parameters
+[1.318s] [ 39%] Built target test_servo_collision
+[1.333s] [ 45%] Built target test_servo_integration
+[1.339s] [ 63%] Built target moveit_servo_lib
+[1.408s] [ 69%] Built target servo_node
+[1.409s] [ 75%] Built target pose_tracking
+[1.573s] [ 81%] Built target test_servo_pose_tracking
+[1.593s] [ 87%] Built target servo_calcs_unit_tests
+[1.593s] [ 93%] Built target servo_node_main
+[2.206s] [100%] Built target servo_pose_tracking_demo
+[2.266s] Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo -- -j14 -l14
+[2.353s] Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo
+[2.354s] -- Install configuration: "Release"
+[2.354s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib.so.2.5.9
+[2.354s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib.so
+[2.392s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so.2.5.9
+[2.392s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so
+[2.392s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libpose_tracking.so
+[2.400s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libservo_node.so
+[2.434s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libservo_controller_input.so
+[2.436s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/moveit_servo/servo_node_main
+[2.473s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/moveit_servo/servo_pose_tracking_demo
+[2.496s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/moveit_servo/fake_command_publisher
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/utilities.h
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/pose_tracking.h
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/make_shared_from_pool.h
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/enforce_limits.hpp
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo_calcs.h
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo_parameters.h
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo_server.h
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/parameter_descriptor_builder.hpp
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo_node.h
+[2.497s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/status_codes.h
+[2.503s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo.h
+[2.503s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/collision_check.h
+[2.503s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/launch
+[2.503s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/launch/servo_example.launch.py
+[2.505s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/launch/pose_tracking_example.launch.py
+[2.505s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config
+[2.531s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/demo_rviz_pose_tracking.rviz
+[2.531s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/panda_simulated_config.yaml
+[2.531s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/panda_simulated_config_pose_tracking.yaml
+[2.531s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/demo_rviz_config.rviz
+[2.531s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/pose_tracking_settings.yaml
+[2.531s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/library_path.sh
+[2.531s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/library_path.dsv
+[2.531s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/ament_index/resource_index/package_run_dependencies/moveit_servo
+[2.531s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/ament_index/resource_index/parent_prefix_path/moveit_servo
+[2.552s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/ament_prefix_path.sh
+[2.567s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/ament_prefix_path.dsv
+[2.567s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/path.sh
+[2.567s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/path.dsv
+[2.567s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/local_setup.bash
+[2.567s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/local_setup.sh
+[2.567s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/local_setup.zsh
+[2.567s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/local_setup.dsv
+[2.567s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/package.dsv
+[2.567s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/ament_index/resource_index/packages/moveit_servo
+[2.567s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/ament_index/resource_index/rclcpp_components/moveit_servo
+[2.584s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/export_moveit_servoExport.cmake
+[2.584s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/export_moveit_servoExport-release.cmake
+[2.584s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/ament_cmake_export_targets-extras.cmake
+[2.584s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.584s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/moveit_servoConfig.cmake
+[2.584s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/moveit_servoConfig-version.cmake
+[2.584s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/package.xml
+[2.611s] Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo

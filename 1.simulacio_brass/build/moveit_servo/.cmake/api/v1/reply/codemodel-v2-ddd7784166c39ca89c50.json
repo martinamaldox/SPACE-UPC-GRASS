@@ -1,0 +1,229 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-b5904bfa44b5920bea92.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				},
+				{
+					"build" : "gtest",
+					"jsonFile" : "directory-gtest-Release-a2408fe1a73b92c5e636.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "/opt/ros/humble/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "moveit_servo",
+					"targetIndexes" : 
+					[
+						0,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "fake_command_publisher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fake_command_publisher-Release-c0ae8de543b5dfb0cea8.json",
+					"name" : "fake_command_publisher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-Release-6ba107075e62c04b2208.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-Release-b2966a933d618d675154.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_servo_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_servo_lib-Release-70296eaaf36617d55e4e.json",
+					"name" : "moveit_servo_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_servo_lib_parameters::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_servo_lib_parameters-Release-eec5fba7d909ce0800d7.json",
+					"name" : "moveit_servo_lib_parameters",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_servo_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_servo_uninstall-Release-4e014787402ea39e01cd.json",
+					"name" : "moveit_servo_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pose_tracking::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pose_tracking-Release-62e9bb63ac33d1add5ed.json",
+					"name" : "pose_tracking",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_calcs_unit_tests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_calcs_unit_tests-Release-4fa29c3bf435f1af1475.json",
+					"name" : "servo_calcs_unit_tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_controller_input::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_controller_input-Release-0967bc1e7750bc014153.json",
+					"name" : "servo_controller_input",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_node-Release-26275dddb4b3ea1fbe34.json",
+					"name" : "servo_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_node_main::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_node_main-Release-25479ba3893211c014d6.json",
+					"name" : "servo_node_main",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_pose_tracking_demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_pose_tracking_demo-Release-ed643f422012d1890169.json",
+					"name" : "servo_pose_tracking_demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_servo_collision::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_servo_collision-Release-afd0c8c7ccbffaa924df.json",
+					"name" : "test_servo_collision",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_servo_integration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_servo_integration-Release-335ced2087111ab2445f.json",
+					"name" : "test_servo_integration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_servo_pose_tracking::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_servo_pose_tracking-Release-335da302e25f6fab12fd.json",
+					"name" : "test_servo_pose_tracking",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-e7d34e6a770eaf4cda3c.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo",
+		"source" : "/home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

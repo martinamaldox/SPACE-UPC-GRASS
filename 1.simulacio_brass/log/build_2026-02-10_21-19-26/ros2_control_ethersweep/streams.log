@@ -1,0 +1,25 @@
+[0.290s] Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep -- -j14 -l14
+[0.366s] Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep -- -j14 -l14
+[0.383s] Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep
+[0.393s] -- Install configuration: ""
+[0.394s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/launch
+[0.394s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/launch/brass_ethersweep_servo.launch.py
+[0.394s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/config
+[0.394s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/servo_config.yaml
+[0.394s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ament_index/resource_index/package_run_dependencies/ros2_control_ethersweep
+[0.394s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ament_index/resource_index/parent_prefix_path/ros2_control_ethersweep
+[0.394s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/ament_prefix_path.sh
+[0.395s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/ament_prefix_path.dsv
+[0.395s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/path.sh
+[0.396s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/path.dsv
+[0.396s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.bash
+[0.396s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.sh
+[0.396s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.zsh
+[0.396s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.dsv
+[0.396s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.dsv
+[0.396s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ament_index/resource_index/packages/ros2_control_ethersweep
+[0.397s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.397s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/cmake/ros2_control_ethersweepConfig.cmake
+[0.397s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/cmake/ros2_control_ethersweepConfig-version.cmake
+[0.397s] -- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.xml
+[0.397s] Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep

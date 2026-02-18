@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="brass_erc">
+
+  <link name="world"/>
+
+  <link
+    name="panda_link0">
+    <inertial>
+      <origin
+        xyz="1.74936420157443E-16 0 0.0998945937281175"
+        rpy="0 0 0" />
+      <mass
+        value="10.9881208527786" />
+      <inertia
+        ixx="0.0809180144572445"
+        ixy="-1.27213054904966E-18"
+        ixz="-1.67383640645878E-18"
+        iyy="0.0938430144572445"
+        iyz="-4.11485747114268E-18"
+        izz="0.10165384153079" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/panda_link0.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/panda_link0.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint
+    name="world_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0.0"
+      rpy="0 0 0" />
+    <parent
+      link="world" />
+    <child
+      link="panda_link0" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  
+  <link
+    name="link_1">
+    <inertial>
+      <origin
+        xyz="-0.00344217026918087 -0.0125591686960189 0.1824797130326403"
+        rpy="0 0 0" />
+      <mass
+        value="0.997627971463062" />
+      <inertia
+        ixx="0.00234255502232845"
+        ixy="-9.43391852045297E-05"
+        ixz="-0.000193617814963382"
+        iyy="0.00421174536690479"
+        iyz="-1.11470258522245E-05"
+        izz="0.00400694111659864" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/link_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_1"
+    type="revolute">
+    <origin
+      xyz="0 0 0.195"
+      rpy="0 0 0" />
+    <parent
+      link="panda_link0" />
+    <child
+      link="link_1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="60"
+      velocity="1" />
+  </joint>
+  <link
+    name="link_2">
+    <inertial>
+      <origin
+        xyz="-0.122123570800282 -0.0085140615264274 -0.0718740317395381"
+        rpy="0 0 0" />
+      <mass
+        value="1.53685783827337" />
+      <inertia
+        ixx="0.00215196087709965"
+        ixy="-0.00107439334312967"
+        ixz="0.000161644791386557"
+        iyy="0.00294295675765542"
+        iyz="0.000112294643517434"
+        izz="0.00403491222720606" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/link_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_2"
+    type="revolute">
+    <origin
+      xyz="0.06 0.07685 0.1225"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="link_1" />
+    <child
+      link="link_2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="60"
+      velocity="1" />
+  </joint>
+  <link
+    name="link_3">
+    <inertial>
+      <origin
+        xyz="0.16536259039323 -0.000166978180051403 0.0337095058071068"
+        rpy="0 0 0" />
+      <mass
+        value="0.686159920477774" />
+      <inertia
+        ixx="0.000314584489082498"
+        ixy="-2.7301132981609E-06"
+        ixz="3.98438702466966E-06"
+        iyy="0.000971154998467458"
+        iyz="1.07471451113221E-07"
+        izz="0.00109411701739519" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/link_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_3"
+    type="revolute">
+    <origin
+      xyz="-0.33098 -0.2308 -0.11285"
+      rpy="0 0 -0.33356" />
+    <parent
+      link="link_2" />
+    <child
+      link="link_3" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="60"
+      velocity="1" />
+  </joint>
+  <link
+    name="link_4">
+    <inertial>
+      <origin
+        xyz="-0.00567731046089753 -6.68748941390351E-06 0.0420494979312219"
+        rpy="0 0 0" />
+      <mass
+        value="0.166267677687293" />
+      <inertia
+        ixx="0.000172655699561408"
+        ixy="1.02129336349024E-07"
+        ixz="1.3146735703289E-06"
+        iyy="0.000103287312818518"
+        iyz="-2.50805750551561E-06"
+        izz="9.95042984064037E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/link_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_4"
+    type="revolute">
+    <origin
+      xyz="0.277 0 0.060494"
+      rpy="0 0 0.7854" />
+    <parent
+      link="link_3" />
+    <child
+      link="link_4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="60"
+      velocity="1" />
+  </joint>
+  <link
+    name="gripper">
+    <inertial>
+      <origin
+        xyz="0.00018837887771252 -0.0179579525624467 0.0633888965844037"
+        rpy="0 0 0" />
+      <mass
+        value="0.564561086895674" />
+      <inertia
+        ixx="0.000199250000567708"
+        ixy="3.43770791447437E-06"
+        ixz="4.14767639832913E-06"
+        iyy="0.000460040627954583"
+        iyz="1.69120226251696E-06"
+        izz="0.000390028079385461" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/gripper.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://brass_erc/meshes/gripper.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_gripper"
+    type="revolute">
+    <origin
+      xyz="0.024869 0 0.04875"
+      rpy="0 1.5708 0" />
+    <parent
+      link="link_4" />
+    <child
+      link="gripper" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="60"
+      velocity="1" />
+  </joint>
+</robot>
+

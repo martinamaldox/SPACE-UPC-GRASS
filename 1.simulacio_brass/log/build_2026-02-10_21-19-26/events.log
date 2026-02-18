@@ -1,0 +1,766 @@
+[0.000000] (-) TimerEvent: {}
+[0.000898] (brass_erc) JobQueued: {'identifier': 'brass_erc', 'dependencies': OrderedDict()}
+[0.001847] (moveit_servo) JobQueued: {'identifier': 'moveit_servo', 'dependencies': OrderedDict()}
+[0.001899] (ros2_control_ethersweep) JobQueued: {'identifier': 'ros2_control_ethersweep', 'dependencies': OrderedDict()}
+[0.001909] (brass_moveit_config) JobQueued: {'identifier': 'brass_moveit_config', 'dependencies': OrderedDict([('brass_erc', '/home/martina/Desktop/space/1.simulacio_brass/install/brass_erc')])}
+[0.001948] (brass_erc) JobStarted: {'identifier': 'brass_erc'}
+[0.007828] (moveit_servo) JobStarted: {'identifier': 'moveit_servo'}
+[0.011024] (ros2_control_ethersweep) JobStarted: {'identifier': 'ros2_control_ethersweep'}
+[0.100349] (-) TimerEvent: {}
+[0.207308] (-) TimerEvent: {}
+[0.291039] (moveit_servo) JobProgress: {'identifier': 'moveit_servo', 'progress': 'cmake'}
+[0.292244] (moveit_servo) Command: {'cmd': ['/usr/bin/cmake', '/home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo', '-DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo'], 'cwd': '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'martina'), ('LC_TIME', 'fr_FR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/martina'), ('OLDPWD', '/home/martina/Desktop/space'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'fr_FR.UTF-8'), ('SYSTEMD_EXEC_PID', '3073'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/martina/Desktop/space/1.simulacio_brass/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'martina'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'martina'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SpaceUbuntu:@/tmp/.ICE-unix/3034,unix/SpaceUbuntu:/tmp/.ICE-unix/3034'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'fr_FR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c0629ff0_0859_44e5_ada5_20d2cfbbb634'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'fr_FR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.L78DK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'fr_FR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'fr_FR.UTF-8'), ('LC_IDENTIFICATION', 'fr_FR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'fr_FR.UTF-8'), ('LC_PAPER', 'fr_FR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.297848] (ros2_control_ethersweep) JobProgress: {'identifier': 'ros2_control_ethersweep', 'progress': 'cmake'}
+[0.300862] (ros2_control_ethersweep) JobProgress: {'identifier': 'ros2_control_ethersweep', 'progress': 'build'}
+[0.300956] (ros2_control_ethersweep) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep', '--', '-j14', '-l14'], 'cwd': '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'martina'), ('LC_TIME', 'fr_FR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/martina'), ('OLDPWD', '/home/martina/Desktop/space'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'fr_FR.UTF-8'), ('SYSTEMD_EXEC_PID', '3073'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/martina/Desktop/space/1.simulacio_brass/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'martina'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'martina'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SpaceUbuntu:@/tmp/.ICE-unix/3034,unix/SpaceUbuntu:/tmp/.ICE-unix/3034'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'fr_FR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c0629ff0_0859_44e5_ada5_20d2cfbbb634'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'fr_FR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.L78DK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'fr_FR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'fr_FR.UTF-8'), ('LC_IDENTIFICATION', 'fr_FR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'fr_FR.UTF-8'), ('LC_PAPER', 'fr_FR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.306145] (moveit_servo) StdoutLine: {'line': b'-- Found moveit_common: 2.5.9 (/opt/ros/humble/share/moveit_common/cmake)\n'}
+[0.306432] (moveit_servo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.308894] (-) TimerEvent: {}
+[0.376916] (ros2_control_ethersweep) CommandEnded: {'returncode': 0}
+[0.378692] (ros2_control_ethersweep) JobProgress: {'identifier': 'ros2_control_ethersweep', 'progress': 'install'}
+[0.394051] (ros2_control_ethersweep) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep'], 'cwd': '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'martina'), ('LC_TIME', 'fr_FR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/martina'), ('OLDPWD', '/home/martina/Desktop/space'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'fr_FR.UTF-8'), ('SYSTEMD_EXEC_PID', '3073'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/martina/Desktop/space/1.simulacio_brass/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'martina'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'martina'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SpaceUbuntu:@/tmp/.ICE-unix/3034,unix/SpaceUbuntu:/tmp/.ICE-unix/3034'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'fr_FR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c0629ff0_0859_44e5_ada5_20d2cfbbb634'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'fr_FR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.L78DK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'fr_FR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'fr_FR.UTF-8'), ('LC_IDENTIFICATION', 'fr_FR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'fr_FR.UTF-8'), ('LC_PAPER', 'fr_FR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.400859] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.404431] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/launch\n'}
+[0.404611] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/launch/brass_ethersweep_servo.launch.py\n'}
+[0.404703] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/config\n'}
+[0.404788] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/servo_config.yaml\n'}
+[0.404855] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ament_index/resource_index/package_run_dependencies/ros2_control_ethersweep\n'}
+[0.404943] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ament_index/resource_index/parent_prefix_path/ros2_control_ethersweep\n'}
+[0.405483] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/ament_prefix_path.sh\n'}
+[0.405578] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/ament_prefix_path.dsv\n'}
+[0.405678] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/path.sh\n'}
+[0.406491] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/path.dsv\n'}
+[0.406600] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.bash\n'}
+[0.406687] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.sh\n'}
+[0.406756] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.zsh\n'}
+[0.407151] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.dsv\n'}
+[0.407224] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.dsv\n'}
+[0.407464] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ament_index/resource_index/packages/ros2_control_ethersweep\n'}
+[0.407567] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.407727] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/cmake/ros2_control_ethersweepConfig.cmake\n'}
+[0.407797] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/cmake/ros2_control_ethersweepConfig-version.cmake\n'}
+[0.407881] (ros2_control_ethersweep) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.xml\n'}
+[0.407948] (ros2_control_ethersweep) CommandEnded: {'returncode': 0}
+[0.410516] (-) TimerEvent: {}
+[0.422195] (ros2_control_ethersweep) JobEnded: {'identifier': 'ros2_control_ethersweep', 'rc': 0}
+[0.490512] (moveit_servo) StderrLine: {'line': b"\x1b[0mmoveit_servo: You did not request a specific build type: Choosing 'Release' for maximum performance\x1b[0m\n"}
+[0.490854] (moveit_servo) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[0.492378] (moveit_servo) StdoutLine: {'line': b'-- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)\n'}
+[0.510975] (-) TimerEvent: {}
+[0.511661] (moveit_servo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.511760] (moveit_servo) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.518542] (moveit_servo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.528539] (moveit_servo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.538556] (moveit_servo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.611592] (-) TimerEvent: {}
+[0.620673] (brass_erc) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/brass_erc', 'build', '--build-base', '/home/martina/Desktop/space/1.simulacio_brass/build/brass_erc/build', 'install', '--record', '/home/martina/Desktop/space/1.simulacio_brass/build/brass_erc/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/martina/Desktop/space/1.simulacio_brass/src/brass_erc', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'martina', 'LC_TIME': 'fr_FR.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/martina', 'OLDPWD': '/home/martina/Desktop/space', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'fr_FR.UTF-8', 'SYSTEMD_EXEC_PID': '3073', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/martina/Desktop/space/1.simulacio_brass/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'martina', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'martina', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/SpaceUbuntu:@/tmp/.ICE-unix/3034,unix/SpaceUbuntu:/tmp/.ICE-unix/3034', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'fr_FR.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c0629ff0_0859_44e5_ada5_20d2cfbbb634', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'fr_FR.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.L78DK3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.109', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'fr_FR.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'fr_FR.UTF-8', 'LC_IDENTIFICATION': 'fr_FR.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/martina/Desktop/space/1.simulacio_brass/build/brass_erc', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/martina/Desktop/space/1.simulacio_brass/build/brass_erc/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/martina/Desktop/space/1.simulacio_brass/install/brass_erc/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'fr_FR.UTF-8', 'LC_PAPER': 'fr_FR.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.666578] (moveit_servo) StdoutLine: {'line': b'-- Found control_toolbox: 3.6.3 (/opt/ros/humble/share/control_toolbox/cmake)\n'}
+[0.682671] (moveit_servo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.683607] (moveit_servo) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.721509] (-) TimerEvent: {}
+[0.752511] (brass_erc) StdoutLine: {'line': b'running egg_info\n'}
+[0.752729] (brass_erc) StdoutLine: {'line': b'writing ../../build/brass_erc/brass_erc.egg-info/PKG-INFO\n'}
+[0.752835] (brass_erc) StdoutLine: {'line': b'writing dependency_links to ../../build/brass_erc/brass_erc.egg-info/dependency_links.txt\n'}
+[0.752866] (brass_erc) StdoutLine: {'line': b'writing entry points to ../../build/brass_erc/brass_erc.egg-info/entry_points.txt\n'}
+[0.752891] (brass_erc) StdoutLine: {'line': b'writing requirements to ../../build/brass_erc/brass_erc.egg-info/requires.txt\n'}
+[0.752916] (brass_erc) StdoutLine: {'line': b'writing top-level names to ../../build/brass_erc/brass_erc.egg-info/top_level.txt\n'}
+[0.753897] (brass_erc) StdoutLine: {'line': b"reading manifest file '../../build/brass_erc/brass_erc.egg-info/SOURCES.txt'\n"}
+[0.757266] (brass_erc) StdoutLine: {'line': b"writing manifest file '../../build/brass_erc/brass_erc.egg-info/SOURCES.txt'\n"}
+[0.757922] (moveit_servo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.758075] (brass_erc) StdoutLine: {'line': b'running build\n'}
+[0.758107] (brass_erc) StdoutLine: {'line': b'running build_py\n'}
+[0.758132] (brass_erc) StdoutLine: {'line': b'running install\n'}
+[0.766831] (brass_erc) StdoutLine: {'line': b'running install_lib\n'}
+[0.766957] (brass_erc) StdoutLine: {'line': b'running install_data\n'}
+[0.766987] (brass_erc) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.767013] (brass_erc) StdoutLine: {'line': b"removing '/home/martina/Desktop/space/1.simulacio_brass/install/brass_erc/lib/python3.10/site-packages/brass_erc-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[0.767039] (brass_erc) StdoutLine: {'line': b'Copying ../../build/brass_erc/brass_erc.egg-info to /home/martina/Desktop/space/1.simulacio_brass/install/brass_erc/lib/python3.10/site-packages/brass_erc-0.0.0-py3.10.egg-info\n'}
+[0.767065] (brass_erc) StdoutLine: {'line': b'running install_scripts\n'}
+[0.774648] (brass_erc) StdoutLine: {'line': b"writing list of installed files to '/home/martina/Desktop/space/1.simulacio_brass/build/brass_erc/install.log'\n"}
+[0.791432] (brass_erc) CommandEnded: {'returncode': 0}
+[0.798992] (brass_erc) JobEnded: {'identifier': 'brass_erc', 'rc': 0}
+[0.800038] (brass_moveit_config) JobStarted: {'identifier': 'brass_moveit_config'}
+[0.805813] (brass_moveit_config) JobProgress: {'identifier': 'brass_moveit_config', 'progress': 'cmake'}
+[0.807687] (brass_moveit_config) JobProgress: {'identifier': 'brass_moveit_config', 'progress': 'build'}
+[0.807754] (brass_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/martina/Desktop/space/1.simulacio_brass/build/brass_moveit_config', '--', '-j14', '-l14'], 'cwd': '/home/martina/Desktop/space/1.simulacio_brass/build/brass_moveit_config', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'martina'), ('LC_TIME', 'fr_FR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/martina'), ('OLDPWD', '/home/martina/Desktop/space'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'fr_FR.UTF-8'), ('SYSTEMD_EXEC_PID', '3073'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/martina/Desktop/space/1.simulacio_brass/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'martina'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'martina'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SpaceUbuntu:@/tmp/.ICE-unix/3034,unix/SpaceUbuntu:/tmp/.ICE-unix/3034'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'fr_FR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c0629ff0_0859_44e5_ada5_20d2cfbbb634'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'fr_FR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.L78DK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/martina/Desktop/space/1.simulacio_brass/install/brass_erc:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'fr_FR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'fr_FR.UTF-8'), ('LC_IDENTIFICATION', 'fr_FR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/martina/Desktop/space/1.simulacio_brass/build/brass_moveit_config'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/martina/Desktop/space/1.simulacio_brass/install/brass_erc/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'fr_FR.UTF-8'), ('LC_PAPER', 'fr_FR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.825184] (-) TimerEvent: {}
+[0.876513] (moveit_servo) StdoutLine: {'line': b'-- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)\n'}
+[0.887591] (moveit_servo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread \n'}
+[0.888608] (brass_moveit_config) CommandEnded: {'returncode': 0}
+[0.890951] (brass_moveit_config) JobProgress: {'identifier': 'brass_moveit_config', 'progress': 'install'}
+[0.891082] (brass_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/martina/Desktop/space/1.simulacio_brass/build/brass_moveit_config'], 'cwd': '/home/martina/Desktop/space/1.simulacio_brass/build/brass_moveit_config', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'martina'), ('LC_TIME', 'fr_FR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/martina'), ('OLDPWD', '/home/martina/Desktop/space'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'fr_FR.UTF-8'), ('SYSTEMD_EXEC_PID', '3073'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/martina/Desktop/space/1.simulacio_brass/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'martina'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'martina'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SpaceUbuntu:@/tmp/.ICE-unix/3034,unix/SpaceUbuntu:/tmp/.ICE-unix/3034'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'fr_FR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c0629ff0_0859_44e5_ada5_20d2cfbbb634'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'fr_FR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.L78DK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/martina/Desktop/space/1.simulacio_brass/install/brass_erc:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'fr_FR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'fr_FR.UTF-8'), ('LC_IDENTIFICATION', 'fr_FR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/martina/Desktop/space/1.simulacio_brass/build/brass_moveit_config'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/martina/Desktop/space/1.simulacio_brass/install/brass_erc/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'fr_FR.UTF-8'), ('LC_PAPER', 'fr_FR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.896592] (brass_moveit_config) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.896859] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/ament_index/resource_index/package_run_dependencies/brass_moveit_config\n'}
+[0.896900] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/ament_index/resource_index/parent_prefix_path/brass_moveit_config\n'}
+[0.896927] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/environment/ament_prefix_path.sh\n'}
+[0.896952] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/environment/ament_prefix_path.dsv\n'}
+[0.896976] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/environment/path.sh\n'}
+[0.897000] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/environment/path.dsv\n'}
+[0.897024] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/local_setup.bash\n'}
+[0.897048] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/local_setup.sh\n'}
+[0.897071] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/local_setup.zsh\n'}
+[0.897095] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/local_setup.dsv\n'}
+[0.897118] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/package.dsv\n'}
+[0.897141] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/ament_index/resource_index/packages/brass_moveit_config\n'}
+[0.897182] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/cmake/brass_moveit_configConfig.cmake\n'}
+[0.897205] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/cmake/brass_moveit_configConfig-version.cmake\n'}
+[0.897229] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/package.xml\n'}
+[0.897253] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/launch\n'}
+[0.897756] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config\n'}
+[0.897866] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/pilz_cartesian_limits.yaml\n'}
+[0.897949] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/brass_erc.srdf\n'}
+[0.898189] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/initial_positions.yaml\n'}
+[0.899905] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/moveit_def.rviz\n'}
+[0.899937] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/brass_erc.ros2_control.xacro\n'}
+[0.899963] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/joint_limits.yaml\n'}
+[0.899986] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/kinematics.yaml\n'}
+[0.900009] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/moveit_controllers.yaml\n'}
+[0.901166] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/ros2_controllers.yaml\n'}
+[0.904278] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/config/brass_erc.urdf.xacro\n'}
+[0.904312] (brass_moveit_config) StdoutLine: {'line': b'-- Up-to-date: /home/martina/Desktop/space/1.simulacio_brass/install/brass_moveit_config/share/brass_moveit_config/.setup_assistant\n'}
+[0.905037] (brass_moveit_config) CommandEnded: {'returncode': 0}
+[0.919726] (moveit_servo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem \n'}
+[0.922832] (brass_moveit_config) JobEnded: {'identifier': 'brass_moveit_config', 'rc': 0}
+[0.925485] (-) TimerEvent: {}
+[0.983309] (moveit_servo) StdoutLine: {'line': b'-- library: /usr/lib/x86_64-linux-gnu/libcurl.so\n'}
+[1.026251] (-) TimerEvent: {}
+[1.047307] (moveit_servo) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.147119] (-) TimerEvent: {}
+[1.147457] (moveit_servo) StdoutLine: {'line': b'-- Found moveit_ros_planning: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning/cmake)\n'}
+[1.150046] (moveit_servo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono \n'}
+[1.167594] (moveit_servo) StdoutLine: {'line': b'-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[1.203121] (moveit_servo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.203546] (moveit_servo) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[1.204554] (moveit_servo) StdoutLine: {'line': b'-- Found ros_testing: 0.4.0 (/opt/ros/humble/share/ros_testing/cmake)\n'}
+[1.206675] (moveit_servo) StdoutLine: {'line': b'-- Found launch_testing_ament_cmake: 1.0.13 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)\n'}
+[1.209006] (moveit_servo) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.223552] (moveit_servo) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.227598] (moveit_servo) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.227764] (moveit_servo) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.227799] (moveit_servo) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.227825] (moveit_servo) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.241428] (moveit_servo) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.245029] (moveit_servo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem \n'}
+[1.247286] (-) TimerEvent: {}
+[1.270040] (moveit_servo) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[1.300579] (moveit_servo) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.301582] (moveit_servo) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo/include\n'}
+[1.301688] (moveit_servo) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.302619] (moveit_servo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.303497] (moveit_servo) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.304211] (moveit_servo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.306095] (moveit_servo) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.347700] (-) TimerEvent: {}
+[1.433977] (moveit_servo) StdoutLine: {'line': b'-- Generating done\n'}
+[1.448119] (-) TimerEvent: {}
+[1.469926] (moveit_servo) StdoutLine: {'line': b'-- Build files have been written to: /home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo\n'}
+[1.504388] (moveit_servo) CommandEnded: {'returncode': 0}
+[1.523245] (moveit_servo) JobProgress: {'identifier': 'moveit_servo', 'progress': 'build'}
+[1.550987] (-) TimerEvent: {}
+[1.564301] (moveit_servo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo', '--', '-j14', '-l14'], 'cwd': '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'martina'), ('LC_TIME', 'fr_FR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/martina'), ('OLDPWD', '/home/martina/Desktop/space'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'fr_FR.UTF-8'), ('SYSTEMD_EXEC_PID', '3073'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/martina/Desktop/space/1.simulacio_brass/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'martina'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'martina'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SpaceUbuntu:@/tmp/.ICE-unix/3034,unix/SpaceUbuntu:/tmp/.ICE-unix/3034'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'fr_FR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c0629ff0_0859_44e5_ada5_20d2cfbbb634'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'fr_FR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.L78DK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'fr_FR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'fr_FR.UTF-8'), ('LC_IDENTIFICATION', 'fr_FR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'fr_FR.UTF-8'), ('LC_PAPER', 'fr_FR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.654449] (-) TimerEvent: {}
+[1.759410] (-) TimerEvent: {}
+[1.770509] (moveit_servo) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib_parameters.dir/src/servo_parameters.cpp.o\x1b[0m\n'}
+[1.775612] (moveit_servo) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/fake_command_publisher.dir/test/publish_fake_jog_commands.cpp.o\x1b[0m\n'}
+[1.783495] (moveit_servo) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/servo_controller_input.dir/src/teleop_demo/joystick_servo_example.cpp.o\x1b[0m\n'}
+[1.789781] (moveit_servo) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib_parameters.dir/src/parameter_descriptor_builder.cpp.o\x1b[0m\n'}
+[1.800002] (moveit_servo) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[1.812034] (moveit_servo) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[1.862814] (-) TimerEvent: {}
+[1.965808] (-) TimerEvent: {}
+[2.067378] (-) TimerEvent: {}
+[2.170726] (-) TimerEvent: {}
+[2.271963] (-) TimerEvent: {}
+[2.386111] (-) TimerEvent: {}
+[2.513493] (-) TimerEvent: {}
+[2.635649] (-) TimerEvent: {}
+[2.765344] (-) TimerEvent: {}
+[2.936262] (moveit_servo) StdoutLine: {'line': b'[ 21%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[2.936416] (-) TimerEvent: {}
+[2.978557] (moveit_servo) StdoutLine: {'line': b'[ 21%] Built target gtest_main\n'}
+[3.181709] (-) TimerEvent: {}
+[3.296167] (-) TimerEvent: {}
+[3.396860] (-) TimerEvent: {}
+[3.498099] (-) TimerEvent: {}
+[3.603836] (-) TimerEvent: {}
+[3.736416] (-) TimerEvent: {}
+[3.837136] (-) TimerEvent: {}
+[3.979140] (-) TimerEvent: {}
+[4.136082] (-) TimerEvent: {}
+[4.269611] (-) TimerEvent: {}
+[4.372080] (-) TimerEvent: {}
+[4.516618] (-) TimerEvent: {}
+[4.617325] (-) TimerEvent: {}
+[4.766004] (-) TimerEvent: {}
+[4.871170] (-) TimerEvent: {}
+[4.991272] (-) TimerEvent: {}
+[5.091849] (-) TimerEvent: {}
+[5.192139] (-) TimerEvent: {}
+[5.293318] (-) TimerEvent: {}
+[5.396889] (-) TimerEvent: {}
+[5.529576] (-) TimerEvent: {}
+[5.651498] (-) TimerEvent: {}
+[5.761564] (-) TimerEvent: {}
+[5.880645] (-) TimerEvent: {}
+[6.027381] (-) TimerEvent: {}
+[6.170208] (-) TimerEvent: {}
+[6.271559] (-) TimerEvent: {}
+[6.280785] (moveit_servo) StdoutLine: {'line': b'[ 24%] \x1b[32m\x1b[1mLinking CXX executable fake_command_publisher\x1b[0m\n'}
+[6.371722] (-) TimerEvent: {}
+[6.465985] (moveit_servo) StdoutLine: {'line': b'[ 24%] Built target fake_command_publisher\n'}
+[6.472745] (-) TimerEvent: {}
+[6.573917] (-) TimerEvent: {}
+[6.675045] (-) TimerEvent: {}
+[6.822309] (-) TimerEvent: {}
+[6.938431] (-) TimerEvent: {}
+[7.046706] (-) TimerEvent: {}
+[7.261847] (-) TimerEvent: {}
+[7.368465] (-) TimerEvent: {}
+[7.494570] (-) TimerEvent: {}
+[7.597766] (-) TimerEvent: {}
+[7.701947] (-) TimerEvent: {}
+[7.809997] (-) TimerEvent: {}
+[7.912838] (-) TimerEvent: {}
+[8.013938] (-) TimerEvent: {}
+[8.065821] (moveit_servo) StdoutLine: {'line': b'[ 27%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[8.110337] (moveit_servo) StdoutLine: {'line': b'[ 27%] Built target gtest\n'}
+[8.114005] (-) TimerEvent: {}
+[8.220185] (-) TimerEvent: {}
+[8.322768] (-) TimerEvent: {}
+[8.465405] (-) TimerEvent: {}
+[8.583601] (-) TimerEvent: {}
+[8.764534] (-) TimerEvent: {}
+[8.912646] (-) TimerEvent: {}
+[9.062188] (-) TimerEvent: {}
+[9.215422] (-) TimerEvent: {}
+[9.394470] (-) TimerEvent: {}
+[9.509031] (-) TimerEvent: {}
+[9.610250] (-) TimerEvent: {}
+[9.785893] (-) TimerEvent: {}
+[9.905102] (-) TimerEvent: {}
+[10.038309] (-) TimerEvent: {}
+[10.138838] (-) TimerEvent: {}
+[10.244117] (-) TimerEvent: {}
+[10.349017] (-) TimerEvent: {}
+[10.456621] (-) TimerEvent: {}
+[10.604253] (-) TimerEvent: {}
+[10.682751] (moveit_servo) StdoutLine: {'line': b'[ 30%] \x1b[32m\x1b[1mLinking CXX shared library libmoveit_servo_lib_parameters.so\x1b[0m\n'}
+[10.707405] (-) TimerEvent: {}
+[10.807618] (-) TimerEvent: {}
+[10.861617] (moveit_servo) StdoutLine: {'line': b'[ 30%] Built target moveit_servo_lib_parameters\n'}
+[10.908359] (-) TimerEvent: {}
+[10.916881] (moveit_servo) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/collision_check.cpp.o\x1b[0m\n'}
+[10.925061] (moveit_servo) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/enforce_limits.cpp.o\x1b[0m\n'}
+[10.925103] (moveit_servo) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/test_servo_integration.dir/test/test_servo_interface.cpp.o\x1b[0m\n'}
+[10.925134] (moveit_servo) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/test_servo_collision.dir/test/test_servo_collision.cpp.o\x1b[0m\n'}
+[10.932666] (moveit_servo) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo_calcs.cpp.o\x1b[0m\n'}
+[10.935054] (moveit_servo) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/utilities.cpp.o\x1b[0m\n'}
+[10.935115] (moveit_servo) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo.cpp.o\x1b[0m\n'}
+[11.014954] (-) TimerEvent: {}
+[11.115687] (moveit_servo) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libservo_controller_input.so\x1b[0m\n'}
+[11.115977] (-) TimerEvent: {}
+[11.216848] (-) TimerEvent: {}
+[11.320340] (-) TimerEvent: {}
+[11.423658] (-) TimerEvent: {}
+[11.525003] (-) TimerEvent: {}
+[11.652523] (-) TimerEvent: {}
+[11.763253] (-) TimerEvent: {}
+[11.790941] (moveit_servo) StdoutLine: {'line': b'[ 54%] Built target servo_controller_input\n'}
+[11.865501] (-) TimerEvent: {}
+[11.974182] (-) TimerEvent: {}
+[12.074696] (-) TimerEvent: {}
+[12.184798] (-) TimerEvent: {}
+[12.287482] (-) TimerEvent: {}
+[12.416268] (-) TimerEvent: {}
+[12.523340] (-) TimerEvent: {}
+[12.666407] (-) TimerEvent: {}
+[12.821636] (-) TimerEvent: {}
+[12.952827] (-) TimerEvent: {}
+[13.053370] (-) TimerEvent: {}
+[13.154091] (-) TimerEvent: {}
+[13.349017] (-) TimerEvent: {}
+[13.449774] (-) TimerEvent: {}
+[13.575249] (-) TimerEvent: {}
+[13.703755] (-) TimerEvent: {}
+[13.845469] (-) TimerEvent: {}
+[13.957504] (-) TimerEvent: {}
+[14.206781] (-) TimerEvent: {}
+[14.312685] (-) TimerEvent: {}
+[14.413902] (-) TimerEvent: {}
+[14.519668] (-) TimerEvent: {}
+[14.626762] (-) TimerEvent: {}
+[14.752400] (-) TimerEvent: {}
+[14.871215] (-) TimerEvent: {}
+[14.973033] (-) TimerEvent: {}
+[15.134653] (-) TimerEvent: {}
+[15.246766] (-) TimerEvent: {}
+[15.365007] (-) TimerEvent: {}
+[15.468177] (-) TimerEvent: {}
+[15.569094] (-) TimerEvent: {}
+[15.670769] (-) TimerEvent: {}
+[15.785605] (-) TimerEvent: {}
+[15.904352] (-) TimerEvent: {}
+[16.008992] (-) TimerEvent: {}
+[16.138244] (-) TimerEvent: {}
+[16.260649] (-) TimerEvent: {}
+[16.379682] (-) TimerEvent: {}
+[16.480675] (-) TimerEvent: {}
+[16.601587] (-) TimerEvent: {}
+[16.711568] (-) TimerEvent: {}
+[16.812284] (-) TimerEvent: {}
+[16.935894] (-) TimerEvent: {}
+[17.044696] (-) TimerEvent: {}
+[17.208339] (-) TimerEvent: {}
+[17.310869] (-) TimerEvent: {}
+[17.413133] (-) TimerEvent: {}
+[17.585881] (-) TimerEvent: {}
+[17.693197] (-) TimerEvent: {}
+[17.810503] (-) TimerEvent: {}
+[17.934294] (-) TimerEvent: {}
+[18.110660] (-) TimerEvent: {}
+[18.301501] (-) TimerEvent: {}
+[18.479787] (-) TimerEvent: {}
+[18.580519] (-) TimerEvent: {}
+[18.697648] (-) TimerEvent: {}
+[18.823626] (-) TimerEvent: {}
+[18.978713] (-) TimerEvent: {}
+[19.098178] (-) TimerEvent: {}
+[19.225702] (-) TimerEvent: {}
+[19.327276] (-) TimerEvent: {}
+[19.430927] (-) TimerEvent: {}
+[19.556745] (-) TimerEvent: {}
+[19.669580] (-) TimerEvent: {}
+[19.804051] (-) TimerEvent: {}
+[20.017891] (-) TimerEvent: {}
+[20.158633] (-) TimerEvent: {}
+[20.307314] (-) TimerEvent: {}
+[20.414790] (-) TimerEvent: {}
+[20.550144] (-) TimerEvent: {}
+[20.657602] (-) TimerEvent: {}
+[20.804573] (-) TimerEvent: {}
+[20.906000] (-) TimerEvent: {}
+[21.006746] (-) TimerEvent: {}
+[21.149228] (-) TimerEvent: {}
+[21.306359] (-) TimerEvent: {}
+[21.445629] (-) TimerEvent: {}
+[21.547700] (-) TimerEvent: {}
+[21.666061] (-) TimerEvent: {}
+[21.833871] (-) TimerEvent: {}
+[22.016639] (-) TimerEvent: {}
+[22.140475] (-) TimerEvent: {}
+[22.269383] (-) TimerEvent: {}
+[22.395212] (-) TimerEvent: {}
+[22.562969] (-) TimerEvent: {}
+[22.663621] (-) TimerEvent: {}
+[22.872147] (-) TimerEvent: {}
+[22.995600] (-) TimerEvent: {}
+[23.195966] (-) TimerEvent: {}
+[23.296331] (-) TimerEvent: {}
+[23.396668] (-) TimerEvent: {}
+[23.569018] (-) TimerEvent: {}
+[23.676525] (-) TimerEvent: {}
+[23.776827] (-) TimerEvent: {}
+[23.877079] (-) TimerEvent: {}
+[23.978123] (-) TimerEvent: {}
+[24.118435] (-) TimerEvent: {}
+[24.312577] (-) TimerEvent: {}
+[24.413503] (-) TimerEvent: {}
+[24.513852] (-) TimerEvent: {}
+[24.614273] (-) TimerEvent: {}
+[24.802284] (-) TimerEvent: {}
+[25.047127] (-) TimerEvent: {}
+[25.149263] (-) TimerEvent: {}
+[25.252002] (-) TimerEvent: {}
+[25.372719] (-) TimerEvent: {}
+[25.523006] (-) TimerEvent: {}
+[25.668719] (-) TimerEvent: {}
+[25.806779] (-) TimerEvent: {}
+[25.950462] (-) TimerEvent: {}
+[26.067677] (-) TimerEvent: {}
+[26.236090] (-) TimerEvent: {}
+[26.336590] (-) TimerEvent: {}
+[26.443483] (-) TimerEvent: {}
+[26.556965] (-) TimerEvent: {}
+[26.688076] (-) TimerEvent: {}
+[26.875636] (-) TimerEvent: {}
+[27.070221] (-) TimerEvent: {}
+[27.207648] (-) TimerEvent: {}
+[27.337502] (-) TimerEvent: {}
+[27.439282] (-) TimerEvent: {}
+[27.600397] (-) TimerEvent: {}
+[27.722623] (-) TimerEvent: {}
+[27.831722] (-) TimerEvent: {}
+[27.991722] (-) TimerEvent: {}
+[28.205934] (-) TimerEvent: {}
+[28.337950] (-) TimerEvent: {}
+[28.478161] (-) TimerEvent: {}
+[28.600499] (-) TimerEvent: {}
+[28.745704] (-) TimerEvent: {}
+[28.847453] (-) TimerEvent: {}
+[28.970528] (-) TimerEvent: {}
+[29.078272] (-) TimerEvent: {}
+[29.179125] (-) TimerEvent: {}
+[29.283953] (-) TimerEvent: {}
+[29.393490] (-) TimerEvent: {}
+[29.521751] (-) TimerEvent: {}
+[29.622714] (-) TimerEvent: {}
+[29.747562] (-) TimerEvent: {}
+[29.861672] (-) TimerEvent: {}
+[30.033581] (-) TimerEvent: {}
+[30.238616] (-) TimerEvent: {}
+[30.357322] (-) TimerEvent: {}
+[30.481447] (-) TimerEvent: {}
+[30.644874] (-) TimerEvent: {}
+[30.774884] (-) TimerEvent: {}
+[30.918460] (-) TimerEvent: {}
+[31.047744] (-) TimerEvent: {}
+[31.149764] (-) TimerEvent: {}
+[31.264430] (-) TimerEvent: {}
+[31.418652] (-) TimerEvent: {}
+[31.620820] (-) TimerEvent: {}
+[31.754442] (-) TimerEvent: {}
+[31.868689] (-) TimerEvent: {}
+[32.028226] (-) TimerEvent: {}
+[32.154360] (-) TimerEvent: {}
+[32.269604] (-) TimerEvent: {}
+[32.286168] (moveit_servo) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX executable test_servo_collision\x1b[0m\n'}
+[32.380379] (-) TimerEvent: {}
+[32.483529] (-) TimerEvent: {}
+[32.583824] (-) TimerEvent: {}
+[32.584991] (moveit_servo) StdoutLine: {'line': b'[ 57%] Built target test_servo_collision\n'}
+[32.693744] (-) TimerEvent: {}
+[32.914223] (-) TimerEvent: {}
+[33.020108] (-) TimerEvent: {}
+[33.196221] (-) TimerEvent: {}
+[33.356144] (-) TimerEvent: {}
+[33.545613] (-) TimerEvent: {}
+[33.647096] (-) TimerEvent: {}
+[33.756484] (-) TimerEvent: {}
+[33.895787] (-) TimerEvent: {}
+[34.035537] (-) TimerEvent: {}
+[34.149835] (-) TimerEvent: {}
+[34.220363] (moveit_servo) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX executable test_servo_integration\x1b[0m\n'}
+[34.255170] (-) TimerEvent: {}
+[34.355600] (-) TimerEvent: {}
+[34.468571] (-) TimerEvent: {}
+[34.491927] (moveit_servo) StdoutLine: {'line': b'[ 60%] Built target test_servo_integration\n'}
+[34.585216] (-) TimerEvent: {}
+[34.705264] (-) TimerEvent: {}
+[34.815546] (-) TimerEvent: {}
+[34.925345] (-) TimerEvent: {}
+[35.085630] (-) TimerEvent: {}
+[35.227040] (-) TimerEvent: {}
+[35.424069] (-) TimerEvent: {}
+[35.576254] (-) TimerEvent: {}
+[35.738844] (-) TimerEvent: {}
+[35.839144] (-) TimerEvent: {}
+[36.012635] (-) TimerEvent: {}
+[36.186739] (-) TimerEvent: {}
+[36.311017] (-) TimerEvent: {}
+[36.423535] (-) TimerEvent: {}
+[36.594227] (-) TimerEvent: {}
+[36.694476] (-) TimerEvent: {}
+[36.860123] (-) TimerEvent: {}
+[36.960463] (-) TimerEvent: {}
+[37.121577] (-) TimerEvent: {}
+[37.234051] (-) TimerEvent: {}
+[37.389345] (-) TimerEvent: {}
+[37.596577] (-) TimerEvent: {}
+[37.698488] (-) TimerEvent: {}
+[37.800192] (-) TimerEvent: {}
+[37.907131] (-) TimerEvent: {}
+[38.060468] (-) TimerEvent: {}
+[38.168252] (-) TimerEvent: {}
+[38.268514] (-) TimerEvent: {}
+[38.369344] (-) TimerEvent: {}
+[38.470339] (-) TimerEvent: {}
+[38.701141] (-) TimerEvent: {}
+[38.884387] (-) TimerEvent: {}
+[39.029159] (-) TimerEvent: {}
+[39.236602] (-) TimerEvent: {}
+[39.389154] (-) TimerEvent: {}
+[39.534205] (-) TimerEvent: {}
+[39.692470] (-) TimerEvent: {}
+[39.816505] (-) TimerEvent: {}
+[39.917699] (-) TimerEvent: {}
+[40.079193] (-) TimerEvent: {}
+[40.200099] (-) TimerEvent: {}
+[40.309718] (-) TimerEvent: {}
+[40.437195] (-) TimerEvent: {}
+[40.538139] (-) TimerEvent: {}
+[40.704893] (-) TimerEvent: {}
+[40.846279] (-) TimerEvent: {}
+[40.951224] (-) TimerEvent: {}
+[41.155996] (-) TimerEvent: {}
+[41.352566] (-) TimerEvent: {}
+[41.459226] (-) TimerEvent: {}
+[41.567410] (-) TimerEvent: {}
+[41.677783] (-) TimerEvent: {}
+[41.778369] (-) TimerEvent: {}
+[41.889694] (-) TimerEvent: {}
+[42.066665] (-) TimerEvent: {}
+[42.169344] (-) TimerEvent: {}
+[42.416409] (-) TimerEvent: {}
+[42.605745] (-) TimerEvent: {}
+[42.706128] (-) TimerEvent: {}
+[42.847503] (-) TimerEvent: {}
+[42.980164] (-) TimerEvent: {}
+[43.080680] (-) TimerEvent: {}
+[43.243138] (-) TimerEvent: {}
+[43.427736] (-) TimerEvent: {}
+[43.610663] (-) TimerEvent: {}
+[43.792576] (-) TimerEvent: {}
+[43.894136] (-) TimerEvent: {}
+[43.994947] (-) TimerEvent: {}
+[44.095472] (-) TimerEvent: {}
+[44.313680] (-) TimerEvent: {}
+[44.426501] (-) TimerEvent: {}
+[44.533028] (-) TimerEvent: {}
+[44.636113] (-) TimerEvent: {}
+[44.757075] (-) TimerEvent: {}
+[44.857529] (-) TimerEvent: {}
+[44.977528] (-) TimerEvent: {}
+[45.079068] (-) TimerEvent: {}
+[45.179271] (-) TimerEvent: {}
+[45.184541] (moveit_servo) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX shared library libmoveit_servo_lib.so\x1b[0m\n'}
+[45.280196] (-) TimerEvent: {}
+[45.406048] (-) TimerEvent: {}
+[45.491940] (moveit_servo) StdoutLine: {'line': b'[ 63%] Built target moveit_servo_lib\n'}
+[45.506530] (-) TimerEvent: {}
+[45.510474] (moveit_servo) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/servo_node.dir/src/servo_node.cpp.o\x1b[0m\n'}
+[45.510794] (moveit_servo) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/pose_tracking.dir/src/pose_tracking.cpp.o\x1b[0m\n'}
+[45.510909] (moveit_servo) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/servo_calcs_unit_tests.dir/test/servo_calcs_unit_tests.cpp.o\x1b[0m\n'}
+[45.617184] (-) TimerEvent: {}
+[45.718757] (-) TimerEvent: {}
+[45.822707] (-) TimerEvent: {}
+[45.927214] (-) TimerEvent: {}
+[46.030495] (-) TimerEvent: {}
+[46.166295] (-) TimerEvent: {}
+[46.292885] (-) TimerEvent: {}
+[46.408544] (-) TimerEvent: {}
+[46.548755] (-) TimerEvent: {}
+[46.671571] (-) TimerEvent: {}
+[46.814639] (-) TimerEvent: {}
+[46.952495] (-) TimerEvent: {}
+[47.067208] (-) TimerEvent: {}
+[47.189455] (-) TimerEvent: {}
+[47.367151] (-) TimerEvent: {}
+[47.490082] (-) TimerEvent: {}
+[47.603527] (-) TimerEvent: {}
+[47.900474] (-) TimerEvent: {}
+[48.166884] (-) TimerEvent: {}
+[48.443720] (-) TimerEvent: {}
+[48.724796] (-) TimerEvent: {}
+[48.988259] (-) TimerEvent: {}
+[49.186179] (-) TimerEvent: {}
+[49.368236] (-) TimerEvent: {}
+[49.468787] (-) TimerEvent: {}
+[49.605271] (-) TimerEvent: {}
+[49.719533] (-) TimerEvent: {}
+[49.890971] (-) TimerEvent: {}
+[50.001495] (-) TimerEvent: {}
+[50.221499] (-) TimerEvent: {}
+[50.361553] (-) TimerEvent: {}
+[50.472679] (-) TimerEvent: {}
+[50.592626] (-) TimerEvent: {}
+[50.714821] (-) TimerEvent: {}
+[50.867224] (-) TimerEvent: {}
+[51.004171] (-) TimerEvent: {}
+[51.163202] (-) TimerEvent: {}
+[51.320130] (-) TimerEvent: {}
+[51.455702] (-) TimerEvent: {}
+[51.654904] (-) TimerEvent: {}
+[51.839621] (-) TimerEvent: {}
+[51.979678] (-) TimerEvent: {}
+[52.085599] (-) TimerEvent: {}
+[52.198249] (-) TimerEvent: {}
+[52.315665] (-) TimerEvent: {}
+[52.426263] (-) TimerEvent: {}
+[52.528228] (-) TimerEvent: {}
+[52.581205] (moveit_servo) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libservo_node.so\x1b[0m\n'}
+[52.646851] (-) TimerEvent: {}
+[52.750242] (-) TimerEvent: {}
+[52.776615] (moveit_servo) StdoutLine: {'line': b'[ 75%] Built target servo_node\n'}
+[52.797401] (moveit_servo) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/servo_node_main.dir/src/servo_node_main.cpp.o\x1b[0m\n'}
+[52.867985] (-) TimerEvent: {}
+[52.969327] (-) TimerEvent: {}
+[53.164675] (-) TimerEvent: {}
+[53.333564] (-) TimerEvent: {}
+[53.481395] (-) TimerEvent: {}
+[53.589061] (-) TimerEvent: {}
+[53.757647] (-) TimerEvent: {}
+[53.915753] (-) TimerEvent: {}
+[54.025582] (-) TimerEvent: {}
+[54.220661] (-) TimerEvent: {}
+[54.379170] (-) TimerEvent: {}
+[54.500273] (-) TimerEvent: {}
+[54.695056] (-) TimerEvent: {}
+[54.868243] (-) TimerEvent: {}
+[55.110293] (-) TimerEvent: {}
+[55.314894] (-) TimerEvent: {}
+[55.494787] (-) TimerEvent: {}
+[55.630377] (-) TimerEvent: {}
+[55.741163] (-) TimerEvent: {}
+[56.006512] (-) TimerEvent: {}
+[56.238697] (-) TimerEvent: {}
+[56.374748] (-) TimerEvent: {}
+[56.525372] (-) TimerEvent: {}
+[56.727966] (-) TimerEvent: {}
+[56.943801] (-) TimerEvent: {}
+[57.194762] (-) TimerEvent: {}
+[57.328193] (-) TimerEvent: {}
+[57.448127] (-) TimerEvent: {}
+[57.562217] (-) TimerEvent: {}
+[57.570321] (moveit_servo) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking CXX shared library libpose_tracking.so\x1b[0m\n'}
+[57.671053] (-) TimerEvent: {}
+[57.774239] (-) TimerEvent: {}
+[57.784114] (moveit_servo) StdoutLine: {'line': b'[ 81%] Built target pose_tracking\n'}
+[57.823253] (moveit_servo) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding CXX object CMakeFiles/servo_pose_tracking_demo.dir/src/cpp_interface_demo/pose_tracking_demo.cpp.o\x1b[0m\n'}
+[57.833267] (moveit_servo) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding CXX object CMakeFiles/test_servo_pose_tracking.dir/test/pose_tracking_test.cpp.o\x1b[0m\n'}
+[58.727650] (-) TimerEvent: {}
+[58.858261] (-) TimerEvent: {}
+[58.920797] (moveit_servo) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking CXX executable servo_node_main\x1b[0m\n'}
+[58.959040] (-) TimerEvent: {}
+[59.084355] (-) TimerEvent: {}
+[59.164065] (moveit_servo) StdoutLine: {'line': b'[ 90%] Built target servo_node_main\n'}
+[59.187302] (-) TimerEvent: {}
+[59.288400] (-) TimerEvent: {}
+[59.390023] (-) TimerEvent: {}
+[59.491009] (-) TimerEvent: {}
+[59.510686] (moveit_servo) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking CXX executable servo_calcs_unit_tests\x1b[0m\n'}
+[59.591553] (-) TimerEvent: {}
+[59.718176] (-) TimerEvent: {}
+[59.778006] (moveit_servo) StdoutLine: {'line': b'[ 93%] Built target servo_calcs_unit_tests\n'}
+[59.818375] (-) TimerEvent: {}
+[59.948051] (-) TimerEvent: {}
+[60.205473] (-) TimerEvent: {}
+[60.402467] (-) TimerEvent: {}
+[60.549022] (-) TimerEvent: {}
+[60.698325] (-) TimerEvent: {}
+[60.823175] (-) TimerEvent: {}
+[61.110698] (-) TimerEvent: {}
+[61.257450] (-) TimerEvent: {}
+[61.428328] (-) TimerEvent: {}
+[61.716521] (-) TimerEvent: {}
+[61.886639] (-) TimerEvent: {}
+[62.134994] (-) TimerEvent: {}
+[62.369158] (-) TimerEvent: {}
+[62.499669] (-) TimerEvent: {}
+[62.726948] (-) TimerEvent: {}
+[62.931932] (-) TimerEvent: {}
+[63.032706] (-) TimerEvent: {}
+[63.189284] (-) TimerEvent: {}
+[63.388929] (-) TimerEvent: {}
+[63.578177] (-) TimerEvent: {}
+[63.772014] (-) TimerEvent: {}
+[63.990020] (-) TimerEvent: {}
+[64.227347] (-) TimerEvent: {}
+[64.418768] (-) TimerEvent: {}
+[64.560203] (-) TimerEvent: {}
+[64.749478] (-) TimerEvent: {}
+[64.946912] (-) TimerEvent: {}
+[65.161722] (-) TimerEvent: {}
+[65.319495] (-) TimerEvent: {}
+[65.467490] (-) TimerEvent: {}
+[65.675448] (-) TimerEvent: {}
+[65.897000] (-) TimerEvent: {}
+[66.081278] (-) TimerEvent: {}
+[66.357340] (-) TimerEvent: {}
+[66.952646] (-) TimerEvent: {}
+[67.167525] (-) TimerEvent: {}
+[67.372604] (-) TimerEvent: {}
+[67.503527] (-) TimerEvent: {}
+[67.652098] (-) TimerEvent: {}
+[67.860408] (-) TimerEvent: {}
+[68.003514] (-) TimerEvent: {}
+[68.146545] (-) TimerEvent: {}
+[68.340019] (-) TimerEvent: {}
+[68.575512] (-) TimerEvent: {}
+[68.765114] (-) TimerEvent: {}
+[68.876003] (-) TimerEvent: {}
+[68.936186] (moveit_servo) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable servo_pose_tracking_demo\x1b[0m\n'}
+[68.979416] (-) TimerEvent: {}
+[69.084142] (-) TimerEvent: {}
+[69.212414] (moveit_servo) StdoutLine: {'line': b'[ 96%] Built target servo_pose_tracking_demo\n'}
+[69.212547] (-) TimerEvent: {}
+[69.374942] (-) TimerEvent: {}
+[69.495209] (-) TimerEvent: {}
+[69.643451] (-) TimerEvent: {}
+[69.780996] (-) TimerEvent: {}
+[69.902443] (-) TimerEvent: {}
+[69.970662] (moveit_servo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable test_servo_pose_tracking\x1b[0m\n'}
+[70.002615] (-) TimerEvent: {}
+[70.103250] (-) TimerEvent: {}
+[70.205949] (-) TimerEvent: {}
+[70.284641] (moveit_servo) StdoutLine: {'line': b'[100%] Built target test_servo_pose_tracking\n'}
+[70.294858] (moveit_servo) CommandEnded: {'returncode': 0}
+[70.295653] (moveit_servo) JobProgress: {'identifier': 'moveit_servo', 'progress': 'install'}
+[70.298887] (moveit_servo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo'], 'cwd': '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'martina'), ('LC_TIME', 'fr_FR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/martina'), ('OLDPWD', '/home/martina/Desktop/space'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'fr_FR.UTF-8'), ('SYSTEMD_EXEC_PID', '3073'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/martina/Desktop/space/1.simulacio_brass/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'martina'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'martina'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/SpaceUbuntu:@/tmp/.ICE-unix/3034,unix/SpaceUbuntu:/tmp/.ICE-unix/3034'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'fr_FR.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c0629ff0_0859_44e5_ada5_20d2cfbbb634'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'fr_FR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.L78DK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'fr_FR.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'fr_FR.UTF-8'), ('LC_IDENTIFICATION', 'fr_FR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'fr_FR.UTF-8'), ('LC_PAPER', 'fr_FR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[70.306009] (moveit_servo) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[70.306220] (-) TimerEvent: {}
+[70.307235] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib.so.2.5.9\n'}
+[70.309951] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib.so.2.5.9" to ""\n'}
+[70.310094] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib.so\n'}
+[70.310461] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so.2.5.9\n'}
+[70.310997] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so.2.5.9" to ""\n'}
+[70.313381] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so\n'}
+[70.313415] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libpose_tracking.so\n'}
+[70.318314] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libpose_tracking.so" to ""\n'}
+[70.318379] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libservo_node.so\n'}
+[70.321129] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libservo_node.so" to ""\n'}
+[70.323411] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libservo_controller_input.so\n'}
+[70.323445] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/libservo_controller_input.so" to ""\n'}
+[70.323733] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/moveit_servo/servo_node_main\n'}
+[70.323766] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/moveit_servo/servo_node_main" to ""\n'}
+[70.323793] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/moveit_servo/servo_pose_tracking_demo\n'}
+[70.324322] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/moveit_servo/servo_pose_tracking_demo" to ""\n'}
+[70.324644] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/moveit_servo/fake_command_publisher\n'}
+[70.324739] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/lib/moveit_servo/fake_command_publisher" to ""\n'}
+[70.324773] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include\n'}
+[70.324836] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo\n'}
+[70.324870] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/utilities.h\n'}
+[70.324898] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/pose_tracking.h\n'}
+[70.325104] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/make_shared_from_pool.h\n'}
+[70.325152] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/enforce_limits.hpp\n'}
+[70.325179] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo_calcs.h\n'}
+[70.325203] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo_parameters.h\n'}
+[70.325433] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo_server.h\n'}
+[70.328023] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/parameter_descriptor_builder.hpp\n'}
+[70.328612] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo_node.h\n'}
+[70.329000] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/status_codes.h\n'}
+[70.329062] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/servo.h\n'}
+[70.329128] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/include/moveit_servo/collision_check.h\n'}
+[70.329159] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/launch\n'}
+[70.329185] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/launch/servo_example.launch.py\n'}
+[70.329210] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/launch/pose_tracking_example.launch.py\n'}
+[70.329234] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config\n'}
+[70.329257] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/demo_rviz_pose_tracking.rviz\n'}
+[70.329281] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/panda_simulated_config.yaml\n'}
+[70.330203] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/panda_simulated_config_pose_tracking.yaml\n'}
+[70.330715] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/demo_rviz_config.rviz\n'}
+[70.330797] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/config/pose_tracking_settings.yaml\n'}
+[70.331398] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/library_path.sh\n'}
+[70.331496] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/library_path.dsv\n'}
+[70.333109] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/ament_index/resource_index/package_run_dependencies/moveit_servo\n'}
+[70.333212] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/ament_index/resource_index/parent_prefix_path/moveit_servo\n'}
+[70.333246] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/ament_prefix_path.sh\n'}
+[70.333274] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/ament_prefix_path.dsv\n'}
+[70.333299] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/path.sh\n'}
+[70.333323] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/environment/path.dsv\n'}
+[70.333464] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/local_setup.bash\n'}
+[70.333491] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/local_setup.sh\n'}
+[70.333516] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/local_setup.zsh\n'}
+[70.333840] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/local_setup.dsv\n'}
+[70.333935] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/package.dsv\n'}
+[70.333966] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/ament_index/resource_index/packages/moveit_servo\n'}
+[70.333992] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/ament_index/resource_index/rclcpp_components/moveit_servo\n'}
+[70.334017] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/export_moveit_servoExport.cmake\n'}
+[70.334041] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/export_moveit_servoExport-release.cmake\n'}
+[70.334066] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[70.334089] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[70.334113] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/moveit_servoConfig.cmake\n'}
+[70.334614] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/cmake/moveit_servoConfig-version.cmake\n'}
+[70.334704] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo/share/moveit_servo/package.xml\n'}
+[70.336857] (moveit_servo) CommandEnded: {'returncode': 0}
+[70.372190] (moveit_servo) JobEnded: {'identifier': 'moveit_servo', 'rc': 0}
+[70.373159] (-) EventReactorShutdown: {}

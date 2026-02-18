@@ -1,0 +1,65 @@
+[0.396s] Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/ros2_control_ethersweep -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep
+[2.352s] -- The CXX compiler identification is GNU 11.4.0
+[2.520s] -- Detecting CXX compiler ABI info
+[3.088s] -- Detecting CXX compiler ABI info - done
+[3.123s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.123s] -- Detecting CXX compile features
+[3.136s] -- Detecting CXX compile features - done
+[3.356s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.061s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.336s] -- Found pluginlib: 5.1.3 (/opt/ros/humble/share/pluginlib/cmake)
+[4.587s] -- Found hardware_interface: 2.53.0 (/opt/ros/humble/share/hardware_interface/cmake)
+[4.826s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.876s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.103s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.412s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.534s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.958s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[7.008s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[7.150s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[7.391s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[7.418s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[7.445s] -- Found FastRTPS: /opt/ros/humble/include  
+[7.456s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[7.540s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[7.585s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[7.691s] -- Looking for C++ include pthread.h
+[8.245s] -- Looking for C++ include pthread.h - found
+[8.245s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[8.469s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[8.474s] -- Found Threads: TRUE  
+[8.897s] -- Found kdl_parser: 2.6.4 (/opt/ros/humble/share/kdl_parser/cmake)
+[8.967s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[8.967s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[8.967s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[9.008s] -- Found controller_interface: 2.53.0 (/opt/ros/humble/share/controller_interface/cmake)
+[9.023s] -- Found realtime_tools: 2.15.0 (/opt/ros/humble/share/realtime_tools/cmake)
+[9.098s] -- Configuring done
+[9.101s] -- Generating done
+[9.103s] -- Build files have been written to: /home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep
+[9.109s] Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/ros2_control_ethersweep -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep
+[9.110s] Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep -- -j14 -l14
+[9.375s] Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep -- -j14 -l14
+[9.375s] Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep
+[9.401s] -- Install configuration: ""
+[9.401s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/launch
+[9.401s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/launch/brass_ethersweep_servo.launch.py
+[9.403s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/config
+[9.403s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/servo_config.yaml
+[9.462s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ament_index/resource_index/package_run_dependencies/ros2_control_ethersweep
+[9.463s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ament_index/resource_index/parent_prefix_path/ros2_control_ethersweep
+[9.478s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/ament_prefix_path.sh
+[9.499s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/ament_prefix_path.dsv
+[9.499s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/path.sh
+[9.499s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/environment/path.dsv
+[9.500s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.bash
+[9.500s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.sh
+[9.501s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.zsh
+[9.501s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/local_setup.dsv
+[9.501s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.dsv
+[9.501s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ament_index/resource_index/packages/ros2_control_ethersweep
+[9.501s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.501s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/cmake/ros2_control_ethersweepConfig.cmake
+[9.501s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/cmake/ros2_control_ethersweepConfig-version.cmake
+[9.501s] -- Installing: /home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.xml
+[9.501s] Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep

@@ -1,0 +1,42 @@
+running egg_info
+creating ../build/brass_erc/brass_erc.egg-info
+writing ../build/brass_erc/brass_erc.egg-info/PKG-INFO
+writing dependency_links to ../build/brass_erc/brass_erc.egg-info/dependency_links.txt
+writing entry points to ../build/brass_erc/brass_erc.egg-info/entry_points.txt
+writing requirements to ../build/brass_erc/brass_erc.egg-info/requires.txt
+writing top-level names to ../build/brass_erc/brass_erc.egg-info/top_level.txt
+writing manifest file '../build/brass_erc/brass_erc.egg-info/SOURCES.txt'
+reading manifest file '../build/brass_erc/brass_erc.egg-info/SOURCES.txt'
+writing manifest file '../build/brass_erc/brass_erc.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/build
+creating /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/build/lib
+creating /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/build/lib/brass_erc
+copying brass_erc/__init__.py -> /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/build/lib/brass_erc
+running install
+running install_lib
+creating /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages/brass_erc
+copying /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/build/lib/brass_erc/__init__.py -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages/brass_erc
+byte-compiling /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages/brass_erc/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/ament_index
+creating /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/ament_index/resource_index
+creating /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/ament_index/resource_index/packages
+copying resource/brass_erc -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/ament_index/resource_index/packages
+copying package.xml -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc
+creating /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/urdf
+copying urdf/brass_erc.urdf -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/urdf
+creating /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/launch
+copying launch/display.launch.py -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/launch
+creating /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/meshes
+copying meshes/panda_link0.STL -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/meshes
+copying meshes/link_4.STL -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/meshes
+copying meshes/gripper.STL -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/meshes
+copying meshes/link_1.STL -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/meshes
+copying meshes/link_2.STL -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/meshes
+copying meshes/link_3.STL -> /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/meshes
+running install_egg_info
+Copying ../build/brass_erc/brass_erc.egg-info to /home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages/brass_erc-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/install.log'

@@ -1,0 +1,314 @@
+[0.387s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.387s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=14, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7b01ad149c30>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b01ad2cb340>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b01ad2cb340>>, mixin_verb=('build',))
+[0.676s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.677s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.677s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.677s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.677s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.677s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.677s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/martina/Desktop/space/1.simulacio_brass/src'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(brass_erc) by extensions ['ignore', 'ignore_ament_install']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(brass_erc) by extension 'ignore'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(brass_erc) by extension 'ignore_ament_install'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(brass_erc) by extensions ['colcon_pkg']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(brass_erc) by extension 'colcon_pkg'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(brass_erc) by extensions ['colcon_meta']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(brass_erc) by extension 'colcon_meta'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(brass_erc) by extensions ['ros']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(brass_erc) by extension 'ros'
+[0.690s] DEBUG:colcon.colcon_core.package_identification:Package 'brass_erc' with type 'ros.ament_python' and name 'brass_erc'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(brass_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(brass_moveit_config) by extension 'ignore'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(brass_moveit_config) by extension 'ignore_ament_install'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(brass_moveit_config) by extensions ['colcon_pkg']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(brass_moveit_config) by extension 'colcon_pkg'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(brass_moveit_config) by extensions ['colcon_meta']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(brass_moveit_config) by extension 'colcon_meta'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(brass_moveit_config) by extensions ['ros']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(brass_moveit_config) by extension 'ros'
+[0.691s] DEBUG:colcon.colcon_core.package_identification:Package 'brass_moveit_config' with type 'ros.ament_cmake' and name 'brass_moveit_config'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(moveit_servo) by extensions ['ignore', 'ignore_ament_install']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(moveit_servo) by extension 'ignore'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(moveit_servo) by extension 'ignore_ament_install'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(moveit_servo) by extensions ['colcon_pkg']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(moveit_servo) by extension 'colcon_pkg'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(moveit_servo) by extensions ['colcon_meta']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(moveit_servo) by extension 'colcon_meta'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(moveit_servo) by extensions ['ros']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(moveit_servo) by extension 'ros'
+[0.693s] DEBUG:colcon.colcon_core.package_identification:Package 'moveit_servo' with type 'ros.ament_cmake' and name 'moveit_servo'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_control_ethersweep) by extensions ['ignore', 'ignore_ament_install']
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_control_ethersweep) by extension 'ignore'
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_control_ethersweep) by extension 'ignore_ament_install'
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_control_ethersweep) by extensions ['colcon_pkg']
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_control_ethersweep) by extension 'colcon_pkg'
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_control_ethersweep) by extensions ['colcon_meta']
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_control_ethersweep) by extension 'colcon_meta'
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_control_ethersweep) by extensions ['ros']
+[0.694s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_control_ethersweep) by extension 'ros'
+[0.695s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_control_ethersweep' with type 'ros.ament_cmake' and name 'ros2_control_ethersweep'
+[0.695s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.695s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.695s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.695s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.695s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.726s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.726s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.730s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 346 installed packages in /opt/ros/humble
+[0.731s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'brass_erc' build argument 'cmake_args' from command line to 'None'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'brass_erc' build argument 'cmake_target' from command line to 'None'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'brass_erc' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'brass_erc' build argument 'cmake_clean_cache' from command line to 'False'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'brass_erc' build argument 'cmake_clean_first' from command line to 'False'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'brass_erc' build argument 'cmake_force_configure' from command line to 'False'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'brass_erc' build argument 'ament_cmake_args' from command line to 'None'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'brass_erc' build argument 'catkin_cmake_args' from command line to 'None'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'brass_erc' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.757s] DEBUG:colcon.colcon_core.verb:Building package 'brass_erc' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc', 'merge_install': False, 'path': '/home/martina/Desktop/space/1.simulacio_brass/src/brass_erc', 'symlink_install': False, 'test_result_base': None}
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'moveit_servo' build argument 'cmake_args' from command line to 'None'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'moveit_servo' build argument 'cmake_target' from command line to 'None'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'moveit_servo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'moveit_servo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'moveit_servo' build argument 'cmake_clean_first' from command line to 'False'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'moveit_servo' build argument 'cmake_force_configure' from command line to 'False'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'moveit_servo' build argument 'ament_cmake_args' from command line to 'None'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'moveit_servo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.757s] Level 5:colcon.colcon_core.verb:set package 'moveit_servo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.757s] DEBUG:colcon.colcon_core.verb:Building package 'moveit_servo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo', 'merge_install': False, 'path': '/home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo', 'symlink_install': False, 'test_result_base': None}
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_ethersweep' build argument 'cmake_args' from command line to 'None'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_ethersweep' build argument 'cmake_target' from command line to 'None'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_ethersweep' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_ethersweep' build argument 'cmake_clean_cache' from command line to 'False'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_ethersweep' build argument 'cmake_clean_first' from command line to 'False'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_ethersweep' build argument 'cmake_force_configure' from command line to 'False'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_ethersweep' build argument 'ament_cmake_args' from command line to 'None'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_ethersweep' build argument 'catkin_cmake_args' from command line to 'None'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_ethersweep' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.758s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_control_ethersweep' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep', 'merge_install': False, 'path': '/home/martina/Desktop/space/1.simulacio_brass/src/ros2_control_ethersweep', 'symlink_install': False, 'test_result_base': None}
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'brass_moveit_config' build argument 'cmake_args' from command line to 'None'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'brass_moveit_config' build argument 'cmake_target' from command line to 'None'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'brass_moveit_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'brass_moveit_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'brass_moveit_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'brass_moveit_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'brass_moveit_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'brass_moveit_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.758s] Level 5:colcon.colcon_core.verb:set package 'brass_moveit_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.758s] DEBUG:colcon.colcon_core.verb:Building package 'brass_moveit_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config', 'merge_install': False, 'path': '/home/martina/Desktop/space/1.simulacio_brass/src/brass_moveit_config', 'symlink_install': False, 'test_result_base': None}
+[0.758s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.759s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.760s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/martina/Desktop/space/1.simulacio_brass/src/brass_erc' with build type 'ament_python'
+[0.760s] Level 1:colcon.colcon_core.shell:create_environment_hook('brass_erc', 'ament_prefix_path')
+[0.767s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.767s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/hook/ament_prefix_path.ps1'
+[0.768s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/hook/ament_prefix_path.dsv'
+[0.769s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/hook/ament_prefix_path.sh'
+[0.770s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.770s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.785s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo' with build type 'ament_cmake'
+[0.799s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo'
+[0.799s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.799s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.806s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/martina/Desktop/space/1.simulacio_brass/src/ros2_control_ethersweep' with build type 'ament_cmake'
+[0.806s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/martina/Desktop/space/1.simulacio_brass/src/ros2_control_ethersweep'
+[0.814s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.814s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.134s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/martina/Desktop/space/1.simulacio_brass/src/brass_erc'
+[1.135s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.135s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.140s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo
+[1.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/ros2_control_ethersweep -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep
+[5.294s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/brass_erc': PYTHONPATH=/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/brass_erc build --build-base /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/build install --record /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/install.log --single-version-externally-managed install_data
+[6.162s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/brass_erc' returned '0': PYTHONPATH=/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/brass_erc build --build-base /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/build install --record /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_erc/install.log --single-version-externally-managed install_data
+[6.275s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc' for CMake module files
+[6.276s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc' for CMake config files
+[6.276s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib'
+[6.276s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/bin'
+[6.277s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/pkgconfig/brass_erc.pc'
+[6.277s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages'
+[6.277s] Level 1:colcon.colcon_core.shell:create_environment_hook('brass_erc', 'pythonpath')
+[6.278s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/hook/pythonpath.ps1'
+[6.278s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/hook/pythonpath.dsv'
+[6.278s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/hook/pythonpath.sh'
+[6.278s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/bin'
+[6.278s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(brass_erc)
+[6.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/package.ps1'
+[6.283s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/package.dsv'
+[6.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/package.sh'
+[6.303s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/package.bash'
+[6.312s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/brass_erc/package.zsh'
+[6.316s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/share/colcon-core/packages/brass_erc)
+[6.318s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/martina/Desktop/space/1.simulacio_brass/src/brass_moveit_config' with build type 'ament_cmake'
+[6.318s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/martina/Desktop/space/1.simulacio_brass/src/brass_moveit_config'
+[6.318s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.318s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.473s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config': AMENT_PREFIX_PATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/brass_moveit_config -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config
+[8.359s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/brass_moveit_config -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config
+[8.389s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config': AMENT_PREFIX_PATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config -- -j14 -l14
+[8.509s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config -- -j14 -l14
+[8.597s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config': AMENT_PREFIX_PATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config
+[8.685s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(brass_moveit_config)
+[8.686s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config' for CMake module files
+[8.692s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config' for CMake config files
+[8.692s] Level 1:colcon.colcon_core.shell:create_environment_hook('brass_moveit_config', 'cmake_prefix_path')
+[8.692s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/hook/cmake_prefix_path.ps1'
+[8.692s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/hook/cmake_prefix_path.dsv'
+[8.688s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/opt/ros/humble PYTHONPATH=/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_erc/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/src/build/brass_moveit_config
+[8.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/hook/cmake_prefix_path.sh'
+[8.708s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/bin'
+[8.708s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/lib/pkgconfig/brass_moveit_config.pc'
+[8.708s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/lib/python3.10/site-packages'
+[8.711s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/bin'
+[8.712s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.ps1'
+[8.713s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.dsv'
+[8.717s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.sh'
+[8.717s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.bash'
+[8.717s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.zsh'
+[8.717s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/colcon-core/packages/brass_moveit_config)
+[8.719s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(brass_moveit_config)
+[8.719s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config' for CMake module files
+[8.725s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config' for CMake config files
+[8.725s] Level 1:colcon.colcon_core.shell:create_environment_hook('brass_moveit_config', 'cmake_prefix_path')
+[8.726s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/hook/cmake_prefix_path.ps1'
+[8.728s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/hook/cmake_prefix_path.dsv'
+[8.740s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/hook/cmake_prefix_path.sh'
+[8.744s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/bin'
+[8.747s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/lib/pkgconfig/brass_moveit_config.pc'
+[8.758s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/lib/python3.10/site-packages'
+[8.758s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/bin'
+[8.758s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.ps1'
+[8.762s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.dsv'
+[8.764s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.sh'
+[8.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.bash'
+[8.781s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/brass_moveit_config/package.zsh'
+[8.783s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/martina/Desktop/space/1.simulacio_brass/src/install/brass_moveit_config/share/colcon-core/packages/brass_moveit_config)
+[9.927s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/ros2_control_ethersweep -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep
+[9.928s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep -- -j14 -l14
+[10.193s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep -- -j14 -l14
+[10.193s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep
+[10.283s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_control_ethersweep)
+[10.283s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep' for CMake module files
+[10.289s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep' for CMake config files
+[10.291s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_ethersweep', 'cmake_prefix_path')
+[10.291s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/hook/cmake_prefix_path.ps1'
+[10.292s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/hook/cmake_prefix_path.dsv'
+[10.302s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/hook/cmake_prefix_path.sh'
+[10.309s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/bin'
+[10.310s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/lib/pkgconfig/ros2_control_ethersweep.pc'
+[10.310s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/lib/python3.10/site-packages'
+[10.312s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/bin'
+[10.314s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.ps1'
+[10.316s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.dsv'
+[10.321s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep
+[10.322s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.sh'
+[10.322s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.bash'
+[10.322s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.zsh'
+[10.323s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/colcon-core/packages/ros2_control_ethersweep)
+[10.323s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_control_ethersweep)
+[10.323s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep' for CMake module files
+[10.324s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep' for CMake config files
+[10.326s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_ethersweep', 'cmake_prefix_path')
+[10.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/hook/cmake_prefix_path.ps1'
+[10.329s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/hook/cmake_prefix_path.dsv'
+[10.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/hook/cmake_prefix_path.sh'
+[10.330s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/bin'
+[10.330s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/lib/pkgconfig/ros2_control_ethersweep.pc'
+[10.331s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/lib/python3.10/site-packages'
+[10.331s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/bin'
+[10.333s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.ps1'
+[10.337s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.dsv'
+[10.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.sh'
+[10.350s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.bash'
+[10.352s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/ros2_control_ethersweep/package.zsh'
+[10.357s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/martina/Desktop/space/1.simulacio_brass/src/install/ros2_control_ethersweep/share/colcon-core/packages/ros2_control_ethersweep)
+[12.585s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo
+[12.586s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo -- -j14 -l14
+[124.284s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo -- -j14 -l14
+[124.376s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo
+[124.678s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit_servo)
+[124.680s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/src/build/moveit_servo
+[124.682s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo' for CMake module files
+[124.693s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo' for CMake config files
+[124.695s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_servo', 'cmake_prefix_path')
+[124.696s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.ps1'
+[124.697s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.dsv'
+[124.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.sh'
+[124.703s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/lib'
+[124.705s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_servo', 'ld_library_path_lib')
+[124.705s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.ps1'
+[124.707s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.dsv'
+[124.707s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.sh'
+[124.707s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/bin'
+[124.709s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/lib/pkgconfig/moveit_servo.pc'
+[124.712s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/lib/python3.10/site-packages'
+[124.712s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/bin'
+[124.713s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.ps1'
+[124.715s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.dsv'
+[124.717s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.sh'
+[124.717s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.bash'
+[124.717s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.zsh'
+[124.721s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/colcon-core/packages/moveit_servo)
+[124.723s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit_servo)
+[124.723s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo' for CMake module files
+[124.723s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo' for CMake config files
+[124.723s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_servo', 'cmake_prefix_path')
+[124.724s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.ps1'
+[124.725s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.dsv'
+[124.733s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.sh'
+[124.739s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/lib'
+[124.739s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit_servo', 'ld_library_path_lib')
+[124.743s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.ps1'
+[124.748s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.dsv'
+[124.754s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.sh'
+[124.758s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/bin'
+[124.760s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/lib/pkgconfig/moveit_servo.pc'
+[124.760s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/lib/python3.10/site-packages'
+[124.760s] Level 1:colcon.colcon_core.environment:checking '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/bin'
+[124.762s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.ps1'
+[124.764s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.dsv'
+[124.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.sh'
+[124.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.bash'
+[124.781s] INFO:colcon.colcon_core.shell:Creating package script '/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/moveit_servo/package.zsh'
+[124.791s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/martina/Desktop/space/1.simulacio_brass/src/install/moveit_servo/share/colcon-core/packages/moveit_servo)
+[124.794s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[124.795s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[124.795s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[124.795s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[124.899s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[124.899s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[124.899s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[125.058s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[125.063s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/martina/Desktop/space/1.simulacio_brass/src/install/local_setup.ps1'
+[125.070s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/martina/Desktop/space/1.simulacio_brass/src/install/_local_setup_util_ps1.py'
+[125.072s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/martina/Desktop/space/1.simulacio_brass/src/install/setup.ps1'
+[125.074s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/martina/Desktop/space/1.simulacio_brass/src/install/local_setup.sh'
+[125.075s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/martina/Desktop/space/1.simulacio_brass/src/install/_local_setup_util_sh.py'
+[125.075s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/martina/Desktop/space/1.simulacio_brass/src/install/setup.sh'
+[125.076s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/martina/Desktop/space/1.simulacio_brass/src/install/local_setup.bash'
+[125.077s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/martina/Desktop/space/1.simulacio_brass/src/install/setup.bash'
+[125.079s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/martina/Desktop/space/1.simulacio_brass/src/install/local_setup.zsh'
+[125.081s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/martina/Desktop/space/1.simulacio_brass/src/install/setup.zsh'

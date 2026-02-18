@@ -1,0 +1,9 @@
+/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep/CMakeFiles/uninstall.dir
+/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep/CMakeFiles/ros2_control_ethersweep_uninstall.dir
+/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep/CMakeFiles/test.dir
+/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep/CMakeFiles/edit_cache.dir
+/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep/CMakeFiles/rebuild_cache.dir
+/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep/CMakeFiles/list_install_components.dir
+/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep/CMakeFiles/install.dir
+/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep/CMakeFiles/install/local.dir
+/home/martina/Desktop/space/1.simulacio_brass/src/build/ros2_control_ethersweep/CMakeFiles/install/strip.dir

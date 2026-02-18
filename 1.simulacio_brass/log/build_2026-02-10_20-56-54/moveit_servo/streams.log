@@ -1,0 +1,33 @@
+[0.271s] Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo
+[0.933s] -- The C compiler identification is GNU 11.4.0
+[1.083s] -- The CXX compiler identification is GNU 11.4.0
+[1.093s] -- Detecting C compiler ABI info
+[1.377s] -- Detecting C compiler ABI info - done
+[1.397s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.416s] -- Detecting C compile features
+[1.429s] -- Detecting C compile features - done
+[1.435s] -- Detecting CXX compiler ABI info
+[1.848s] -- Detecting CXX compiler ABI info - done
+[1.894s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.894s] -- Detecting CXX compile features
+[1.894s] -- Detecting CXX compile features - done
+[2.183s] [31mCMake Error at CMakeLists.txt:30 (find_package):
+[2.183s]   By not providing "Findmoveit_common.cmake" in CMAKE_MODULE_PATH this
+[2.184s]   project has asked CMake to find a package configuration file provided by
+[2.184s]   "moveit_common", but CMake did not find one.
+[2.184s] 
+[2.184s]   Could not find a package configuration file provided by "moveit_common"
+[2.184s]   with any of the following names:
+[2.184s] 
+[2.184s]     moveit_commonConfig.cmake
+[2.184s]     moveit_common-config.cmake
+[2.184s] 
+[2.184s]   Add the installation prefix of "moveit_common" to CMAKE_PREFIX_PATH or set
+[2.184s]   "moveit_common_DIR" to a directory containing one of the above files.  If
+[2.184s]   "moveit_common" provides a separate development package or SDK, be sure it
+[2.184s]   has been installed.
+[2.184s] 
+[2.184s] [0m
+[2.184s] -- Configuring incomplete, errors occurred!
+[2.184s] See also "/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo/CMakeFiles/CMakeOutput.log".
+[2.203s] Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/moveit_servo -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/install/moveit_servo

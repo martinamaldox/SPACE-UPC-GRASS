@@ -1,0 +1,6 @@
+source;share/brass_erc/hook/pythonpath.ps1
+source;share/brass_erc/hook/pythonpath.dsv
+source;share/brass_erc/hook/pythonpath.sh
+source;share/brass_erc/hook/ament_prefix_path.ps1
+source;share/brass_erc/hook/ament_prefix_path.dsv
+source;share/brass_erc/hook/ament_prefix_path.sh

@@ -1,0 +1,22 @@
+[0.229s] Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/martina/Desktop/space/1.simulacio_brass/src/ros2_control_ethersweep -DCMAKE_INSTALL_PREFIX=/home/martina/Desktop/space/1.simulacio_brass/install/ros2_control_ethersweep
+[0.238s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.438s] -- Found pluginlib: 5.1.2 (/opt/ros/humble/share/pluginlib/cmake)
+[0.465s] -- Configuring incomplete, errors occurred!
+[0.466s] See also "/home/martina/Desktop/space/1.simulacio_brass/build/ros2_control_ethersweep/CMakeFiles/CMakeOutput.log".
+[0.469s] [31mCMake Error at CMakeLists.txt:31 (find_package):
+[0.469s]   By not providing "Findhardware_interface.cmake" in CMAKE_MODULE_PATH this
+[0.469s]   project has asked CMake to find a package configuration file provided by
+[0.469s]   "hardware_interface", but CMake did not find one.
+[0.469s] 
+[0.469s]   Could not find a package configuration file provided by
+[0.469s]   "hardware_interface" with any of the following names:
+[0.469s] 
+[0.470s]     hardware_interfaceConfig.cmake
+[0.470s]     hardware_interface-config.cmake
+[0.470s] 
+[0.470s]   Add the installation prefix of "hardware_interface" to CMAKE_PREFIX_PATH or
+[0.470s]   set "hardware_interface_DIR" to a directory containing one of the above
+[0.470s]   files.  If "hardware_interface" provides a separate development package or
+[0.470s]   SDK, be sure it has been installed.
+[0.470s] 
+[0.470s] [0m

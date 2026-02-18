@@ -1,0 +1,4 @@
+Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo -- -j14 -l14
+Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo -- -j14 -l14
+Invoking command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo
+Invoked command in '/home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/martina/Desktop/space/1.simulacio_brass/build/moveit_servo

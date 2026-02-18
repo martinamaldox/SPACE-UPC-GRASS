@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="brass_erc">
+    <xacro:arg name="initial_positions_file" default="initial_positions.yaml" />
+
+    <!-- Import brass_erc urdf file -->
+    <xacro:include filename="$(find brass_erc)/urdf/brass_erc.urdf" />
+
+    <!-- Import control_xacro -->
+    <xacro:include filename="brass_erc.ros2_control.xacro" />
+
+
+    <xacro:brass_erc_ros2_control name="brass_erc" initial_positions_file="$(arg initial_positions_file)"/>
+
+</robot>

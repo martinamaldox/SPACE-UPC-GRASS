@@ -1,0 +1,10 @@
+<!--library path="ros2_control_ethersweep"-->
+<library path="ros2_control_ethersweep">
+  <class name="ros2_control_ethersweep/RobotSystem"
+         type="ros2_control_ethersweep::RobotSystem"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Robot hardware plugin for 6 dof robot tutorial.
+    </description>
+  </class>
+</library>
